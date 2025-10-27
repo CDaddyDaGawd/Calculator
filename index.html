@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="475497 (1).png">
+</head>
+ <h1>Not an Apple Calculator</h1>
+<div class="casing"> 
+<body>
+       
+    <div class="Calculator">
+        <input id="display" class="display" readonly >
+        <div class="keys">
+        <button id="button" class="orange" onclick="clearDisplay()">C</button>
+        <button id="button" class="orange" onclick="AppendToDisplay('/')">/</button>
+        <button id="button" class="orange" onclick="AppendToDisplay('*')">*</button>
+        <button id="button" class="orange" onclick="AppendToDisplay('+')">+</button>
+        <button id="button" class="num" onclick="AppendToDisplay('7')">7</button>
+        <button id="button" class="num" onclick="AppendToDisplay('8')">8</button>
+        <button id="button" class="num" onclick="AppendToDisplay('9')">9</button>
+        <button id="button" class="orange" onclick="AppendToDisplay('-')">-</button>
+        <button id="button" class="num" onclick="AppendToDisplay('4')">4</button>
+        <button id="button" class="num" onclick="AppendToDisplay('5')">5</button>
+        <button id="button" class="num" onclick="AppendToDisplay('6')">6</button>
+        <button id="button" class="orange" onclick="AppendToDisplay('.')">.</button>
+        <button id="button" class="num" onclick="AppendToDisplay('1')">1</button>
+        <button id="button" class="num" onclick="AppendToDisplay('2')">2</button>
+        <button id="button" class="num" onclick="AppendToDisplay('3')">3</button>
+        <button id="button" class="orange" onclick="Calculate()">=</button>
+        <button id="button" class="num" onclick="AppendToDisplay('0')">0</button>
+
+        
+    </div>
+</div>
+     <script src="script.js"></script>
+</body>
+</html>`
